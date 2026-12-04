@@ -1,5 +1,14 @@
 # Gestión de Reseñas
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** WordPress customer feedback and review management for one or more locations.
+>
+> **ES:** Gestión de opiniones y reseñas de clientes para una o varias sedes en WordPress.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 Plugin gratuito para WordPress desarrollado por Kairoseth para solicitar valoraciones, recoger feedback de clientes y gestionar reseñas para una o múltiples sedes.
 
 ## Estado
